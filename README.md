@@ -160,3 +160,15 @@ The test suite includes service, repository, migration, backup, cache, and concu
 This project is licensed under the MIT License. See `LICENSE`.
 
 Third-party components are documented in `THIRD-PARTY-NOTICES.md`.
+
+## Support Zanthea
+
+Zanthea is free and open-source. If you find the project useful and would like to support its continued development, consider making a donation.
+
+**Bitcoin (BTC)**
+
+```text
+bc1qs2peupf3a8ql8n2uptwfqlqndndgz6jvptxv6c
+```
+
+Thank you for supporting independent open-source development!
