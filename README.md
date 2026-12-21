@@ -1,4 +1,15 @@
-# Zanthea Backend
+<h1 align="center">Zanthea Backend</h1>
+
+<p align="center">
+  A Rust-powered local API for Zanthea's desktop investment portfolio tracker.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Rust-orange">
+  <img src="https://img.shields.io/badge/Framework-Axum-blue">
+  <img src="https://img.shields.io/badge/Database-SQLite-blue">
+  <img src="https://img.shields.io/badge/License-MIT-green">
+</p>
 
 Zanthea Backend is the Rust service for the Zanthea desktop portfolio tracker. It provides the local HTTP API used by the Tauri desktop application, including portfolio data, transactions, market data, snapshots, backups, and vault-related operations.
 
@@ -36,6 +47,10 @@ src/
 migrations/     SQLite migrations
 .sqlx/          SQLx offline query cache
 ```
+
+## Related Repository
+
+- [Zanthea](https://github.com/medamineabidi/zanthea) — React frontend and Tauri desktop application powered by this backend.
 
 ## Prerequisites
 
