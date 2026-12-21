@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            INSERT INTO latest_quotes (\n                asset_id, price, change_percent, previous_close, day_change,\n                market_cap, volume, volume_currency, market_cap_currency, timestamp, currency, unit\n            ) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)\n            ON CONFLICT(asset_id) DO UPDATE SET\n                price = excluded.price,\n                change_percent = excluded.change_percent,\n                previous_close = excluded.previous_close,\n                day_change = excluded.day_change,\n                market_cap = excluded.market_cap,\n                volume = excluded.volume,\n                volume_currency = excluded.volume_currency,\n                market_cap_currency = excluded.market_cap_currency,\n                timestamp = excluded.timestamp,\n                currency = excluded.currency,\n                unit = excluded.unit\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 12
+    },
+    "nullable": []
+  },
+  "hash": "3898c9bd59d8170383cf60a750b9300fbeab868941abc5dacdf4dc437bfe8509"
+}

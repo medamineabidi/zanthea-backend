@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE watchlist_items SET asset_id = ?1 WHERE asset_id = ?2 AND asset_id != ?1",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "e94a0a8a1e7d5ecc8a916850d18d1ddaeae46bed5bc33cda6274c9a5a8bfbaa1"
+}

@@ -1,0 +1,29 @@
+/target
+/data
+/.env
+/.env.*
+!.env.example
+
+# Local SQLite databases and auxiliary files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.wal
+*.shm
+
+# Logs
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# IDE metadata
+.idea/
+.vscode/

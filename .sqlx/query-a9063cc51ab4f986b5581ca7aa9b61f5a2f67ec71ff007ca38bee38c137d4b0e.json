@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE portfolios SET name = ?1, base_currency = ?2, updated_at = ?3, opening_balance = ?4, last_refreshed_at = ?5, external_cash_flow_status = ?6, external_cash_flow_complete_from = ?7, external_cash_flow_complete_through = ?8 WHERE id = ?9",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 9
+    },
+    "nullable": []
+  },
+  "hash": "a9063cc51ab4f986b5581ca7aa9b61f5a2f67ec71ff007ca38bee38c137d4b0e"
+}

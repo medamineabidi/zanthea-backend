@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "DELETE FROM latest_quotes WHERE asset_id = ?1",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": []
+  },
+  "hash": "99dd11ede29415984ac0b3e9f8ad2ee7c066c5e36d2943be6c84f10931eda8d3"
+}

@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO portfolios (name, base_currency, created_at, updated_at, opening_balance, last_refreshed_at, external_cash_flow_status, external_cash_flow_complete_from, external_cash_flow_complete_through) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 9
+    },
+    "nullable": []
+  },
+  "hash": "e366adfe6421a9cb3b8f3bc1e165176b1207958b8ba5a8dcd7b73783f7f230e7"
+}

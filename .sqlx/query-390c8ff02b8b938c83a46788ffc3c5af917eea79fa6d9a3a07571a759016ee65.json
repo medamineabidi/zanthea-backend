@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE assets SET catalog_name = ?1, updated_at = ?2 WHERE id = ?3 AND (catalog_name IS NULL OR catalog_name = '')",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 3
+    },
+    "nullable": []
+  },
+  "hash": "390c8ff02b8b938c83a46788ffc3c5af917eea79fa6d9a3a07571a759016ee65"
+}

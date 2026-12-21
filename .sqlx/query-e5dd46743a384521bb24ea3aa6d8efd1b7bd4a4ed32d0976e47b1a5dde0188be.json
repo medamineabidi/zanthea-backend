@@ -1,0 +1,74 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT id, name, base_currency, created_at, updated_at, opening_balance, last_refreshed_at, external_cash_flow_status, external_cash_flow_complete_from, external_cash_flow_complete_through FROM portfolios ORDER BY updated_at DESC",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "name",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "base_currency",
+        "ordinal": 2,
+        "type_info": "Text"
+      },
+      {
+        "name": "created_at",
+        "ordinal": 3,
+        "type_info": "Text"
+      },
+      {
+        "name": "updated_at",
+        "ordinal": 4,
+        "type_info": "Text"
+      },
+      {
+        "name": "opening_balance",
+        "ordinal": 5,
+        "type_info": "Float"
+      },
+      {
+        "name": "last_refreshed_at",
+        "ordinal": 6,
+        "type_info": "Text"
+      },
+      {
+        "name": "external_cash_flow_status",
+        "ordinal": 7,
+        "type_info": "Text"
+      },
+      {
+        "name": "external_cash_flow_complete_from",
+        "ordinal": 8,
+        "type_info": "Text"
+      },
+      {
+        "name": "external_cash_flow_complete_through",
+        "ordinal": 9,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true
+    ]
+  },
+  "hash": "e5dd46743a384521bb24ea3aa6d8efd1b7bd4a4ed32d0976e47b1a5dde0188be"
+}

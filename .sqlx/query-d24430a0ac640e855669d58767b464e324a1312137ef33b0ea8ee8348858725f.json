@@ -1,0 +1,56 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT asset_id, timestamp, open, high, low, close, volume FROM candles WHERE asset_id = ? AND timestamp >= ? AND timestamp <= ? ORDER BY timestamp ASC",
+  "describe": {
+    "columns": [
+      {
+        "name": "asset_id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "timestamp",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "open",
+        "ordinal": 2,
+        "type_info": "Float"
+      },
+      {
+        "name": "high",
+        "ordinal": 3,
+        "type_info": "Float"
+      },
+      {
+        "name": "low",
+        "ordinal": 4,
+        "type_info": "Float"
+      },
+      {
+        "name": "close",
+        "ordinal": 5,
+        "type_info": "Float"
+      },
+      {
+        "name": "volume",
+        "ordinal": 6,
+        "type_info": "Float"
+      }
+    ],
+    "parameters": {
+      "Right": 3
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "hash": "d24430a0ac640e855669d58767b464e324a1312137ef33b0ea8ee8348858725f"
+}

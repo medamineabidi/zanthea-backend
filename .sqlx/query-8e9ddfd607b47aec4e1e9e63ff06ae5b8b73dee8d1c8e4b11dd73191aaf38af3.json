@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "DELETE FROM candles WHERE asset_id = ?1",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": []
+  },
+  "hash": "8e9ddfd607b47aec4e1e9e63ff06ae5b8b73dee8d1c8e4b11dd73191aaf38af3"
+}

@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO assets (symbol, name, asset_type, provider_id, provider, updated_at) VALUES ('DUPTEST', 'Dup Test', 'Stock', 'DUPTEST', 'TwelveData', datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "499f06268c772e19c338def9407283fbf4d2c0fcce531c4e203798a2ff4f2ab1"
+}

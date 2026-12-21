@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n                INSERT OR REPLACE INTO market_quotes_cache\n                (ticker, provider, provider_id, price, previous_close, change_percent, market_cap, volume, volume_currency, market_cap_currency, retrieved_at, currency, unit)\n                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)\n\n                ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 13
+    },
+    "nullable": []
+  },
+  "hash": "bf6736ebcce27db2b8fae083297deae2fc1cc427e06e5beade575e0f34ca2674"
+}

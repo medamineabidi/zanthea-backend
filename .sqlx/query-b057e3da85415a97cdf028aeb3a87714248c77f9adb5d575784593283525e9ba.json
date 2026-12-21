@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO assets (symbol, name, asset_type, provider_id, provider, updated_at) VALUES ('AAPL', 'Apple Finnhub', 'Stock', 'AAPL', 'Finnhub', datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "b057e3da85415a97cdf028aeb3a87714248c77f9adb5d575784593283525e9ba"
+}

@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO assets (symbol, name, asset_type, provider_id, provider, updated_at) VALUES ('DUPTEST', 'Dup CoinGecko Crypto', 'Crypto', 'dumbcg', 'CoinGecko', datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "d85c35b8fe1b45be13a67ac546e8f88ea9108ab363019fcf818b405e4faaf52f"
+}

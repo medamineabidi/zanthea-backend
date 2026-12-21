@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO assets (symbol, name, asset_type, provider_id, provider, logo_url, updated_at) VALUES ('MIDD', 'MIDD Stock', 'Stock', 'MIDD', 'Finnhub', 'https://old.example.com/midd-stock.png', datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "bd8d567b4eca5ebf24ec75a7f6521215af0ef75ffe3d31aef6ecb6e25ec03365"
+}

@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE transactions SET asset_id = ?1 WHERE asset_id = ?2 AND asset_id != ?1",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "87758e470d2ef88a7545db9c74ab9838388e6b62c5cd4e4cf6b85eb9d8107ba1"
+}

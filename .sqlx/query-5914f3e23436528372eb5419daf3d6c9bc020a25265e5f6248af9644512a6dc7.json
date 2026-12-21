@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO assets (symbol, name, asset_type, currency, exchange, provider_id, provider, market_cap_rank, logo_url, catalog_name, updated_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11) ON CONFLICT(provider, provider_id) DO UPDATE SET symbol = excluded.symbol, name = assets.name, asset_type = excluded.asset_type, currency = excluded.currency, exchange = excluded.exchange, market_cap_rank = excluded.market_cap_rank, logo_url = CASE WHEN excluded.logo_url IS NOT NULL THEN excluded.logo_url ELSE assets.logo_url END, catalog_name = CASE WHEN excluded.catalog_name IS NOT NULL THEN excluded.catalog_name ELSE assets.catalog_name END, updated_at = excluded.updated_at",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 11
+    },
+    "nullable": []
+  },
+  "hash": "5914f3e23436528372eb5419daf3d6c9bc020a25265e5f6248af9644512a6dc7"
+}

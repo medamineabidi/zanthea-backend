@@ -1,0 +1,80 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            SELECT ticker, price, previous_close, change_percent, market_cap, volume, volume_currency, market_cap_currency, retrieved_at, currency, unit\n            FROM market_quotes_cache\n            WHERE provider = ? AND provider_id = ?\n            ",
+  "describe": {
+    "columns": [
+      {
+        "name": "ticker",
+        "ordinal": 0,
+        "type_info": "Text"
+      },
+      {
+        "name": "price",
+        "ordinal": 1,
+        "type_info": "Float"
+      },
+      {
+        "name": "previous_close",
+        "ordinal": 2,
+        "type_info": "Float"
+      },
+      {
+        "name": "change_percent",
+        "ordinal": 3,
+        "type_info": "Float"
+      },
+      {
+        "name": "market_cap",
+        "ordinal": 4,
+        "type_info": "Float"
+      },
+      {
+        "name": "volume",
+        "ordinal": 5,
+        "type_info": "Float"
+      },
+      {
+        "name": "volume_currency",
+        "ordinal": 6,
+        "type_info": "Text"
+      },
+      {
+        "name": "market_cap_currency",
+        "ordinal": 7,
+        "type_info": "Text"
+      },
+      {
+        "name": "retrieved_at",
+        "ordinal": 8,
+        "type_info": "Text"
+      },
+      {
+        "name": "currency",
+        "ordinal": 9,
+        "type_info": "Text"
+      },
+      {
+        "name": "unit",
+        "ordinal": 10,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "hash": "292258be2cb81d081757d916827d7e34c1bbdc8467fdd733790248df136c676f"
+}

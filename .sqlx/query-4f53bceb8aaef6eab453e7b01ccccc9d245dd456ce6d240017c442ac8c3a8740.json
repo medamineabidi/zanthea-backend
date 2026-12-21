@@ -1,0 +1,86 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT id, symbol, name, asset_type, currency, exchange, provider_id, provider, market_cap_rank, logo_url, catalog_name, updated_at FROM assets WHERE UPPER(symbol) = UPPER(?) AND asset_type = ? AND provider_id = ? ORDER BY id",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "symbol",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "name",
+        "ordinal": 2,
+        "type_info": "Text"
+      },
+      {
+        "name": "asset_type",
+        "ordinal": 3,
+        "type_info": "Text"
+      },
+      {
+        "name": "currency",
+        "ordinal": 4,
+        "type_info": "Text"
+      },
+      {
+        "name": "exchange",
+        "ordinal": 5,
+        "type_info": "Text"
+      },
+      {
+        "name": "provider_id",
+        "ordinal": 6,
+        "type_info": "Text"
+      },
+      {
+        "name": "provider",
+        "ordinal": 7,
+        "type_info": "Text"
+      },
+      {
+        "name": "market_cap_rank",
+        "ordinal": 8,
+        "type_info": "Float"
+      },
+      {
+        "name": "logo_url",
+        "ordinal": 9,
+        "type_info": "Text"
+      },
+      {
+        "name": "catalog_name",
+        "ordinal": 10,
+        "type_info": "Text"
+      },
+      {
+        "name": "updated_at",
+        "ordinal": 11,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 3
+    },
+    "nullable": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "hash": "4f53bceb8aaef6eab453e7b01ccccc9d245dd456ce6d240017c442ac8c3a8740"
+}

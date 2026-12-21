@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS _migration_test (
+    id INTEGER PRIMARY KEY
+);

@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO transactions (portfolio_id, asset_id, transaction_type, shares, price, fees, exchange_rate, notes, executed_at, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 10
+    },
+    "nullable": []
+  },
+  "hash": "16f984990f29346db84c6563b196f51810ef54f8a4263ec07f471d6a01cea3c1"
+}

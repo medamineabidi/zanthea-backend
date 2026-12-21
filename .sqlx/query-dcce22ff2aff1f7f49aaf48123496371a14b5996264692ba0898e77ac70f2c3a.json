@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO assets (symbol, name, asset_type, provider_id, provider, logo_url, updated_at) VALUES ('MIDD', 'MIDD ETF', 'ETF', 'MIDD', 'TwelveData', 'https://old.example.com/midd-etf.png', datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": []
+  },
+  "hash": "dcce22ff2aff1f7f49aaf48123496371a14b5996264692ba0898e77ac70f2c3a"
+}

@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE transactions SET portfolio_id = ?1, asset_id = ?2, transaction_type = ?3, shares = ?4, price = ?5, fees = ?6, exchange_rate = ?7, notes = ?8, executed_at = ?9, created_at = ?10 WHERE id = ?11",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 11
+    },
+    "nullable": []
+  },
+  "hash": "2bccf2faad5f74f9b2eff72de0ea93d7ad71306c31938fc017d9ae0c6e9c6cc8"
+}

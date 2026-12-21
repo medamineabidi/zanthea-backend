@@ -1,0 +1,38 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT id, watchlist_id, asset_id, added_at FROM watchlist_items WHERE watchlist_id = ? ORDER BY added_at DESC",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "watchlist_id",
+        "ordinal": 1,
+        "type_info": "Integer"
+      },
+      {
+        "name": "asset_id",
+        "ordinal": 2,
+        "type_info": "Integer"
+      },
+      {
+        "name": "added_at",
+        "ordinal": 3,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "81acd5f178a8d985df32161a89fd0c137c52c715fbf276cdf60bd2f1cdd4a7ee"
+}

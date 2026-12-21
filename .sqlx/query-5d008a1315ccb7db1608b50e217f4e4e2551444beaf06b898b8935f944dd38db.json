@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "UPDATE assets SET logo_url = ?1, updated_at = ?2 WHERE provider = ?3 AND provider_id = ?4",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 4
+    },
+    "nullable": []
+  },
+  "hash": "5d008a1315ccb7db1608b50e217f4e4e2551444beaf06b898b8935f944dd38db"
+}

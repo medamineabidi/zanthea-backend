@@ -1,0 +1,80 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT id, portfolio_id, asset_id, transaction_type, shares, price, fees, exchange_rate, notes, executed_at, created_at FROM transactions WHERE asset_id = ? ORDER BY executed_at DESC",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "portfolio_id",
+        "ordinal": 1,
+        "type_info": "Integer"
+      },
+      {
+        "name": "asset_id",
+        "ordinal": 2,
+        "type_info": "Integer"
+      },
+      {
+        "name": "transaction_type",
+        "ordinal": 3,
+        "type_info": "Text"
+      },
+      {
+        "name": "shares",
+        "ordinal": 4,
+        "type_info": "Float"
+      },
+      {
+        "name": "price",
+        "ordinal": 5,
+        "type_info": "Float"
+      },
+      {
+        "name": "fees",
+        "ordinal": 6,
+        "type_info": "Float"
+      },
+      {
+        "name": "exchange_rate",
+        "ordinal": 7,
+        "type_info": "Float"
+      },
+      {
+        "name": "notes",
+        "ordinal": 8,
+        "type_info": "Text"
+      },
+      {
+        "name": "executed_at",
+        "ordinal": 9,
+        "type_info": "Text"
+      },
+      {
+        "name": "created_at",
+        "ordinal": 10,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ]
+  },
+  "hash": "68fb7cd68d1f8ca2d54481d2521cff745a5db9eccf569da54a46ad35ac349779"
+}

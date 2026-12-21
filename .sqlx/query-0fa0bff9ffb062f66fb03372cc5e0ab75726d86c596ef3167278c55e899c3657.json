@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO vault (id, salt, argon_memory_cost, argon_iterations, argon_parallelism, created_at, version, verification_token, recovery_salt, recovery_verification_token) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 10
+    },
+    "nullable": []
+  },
+  "hash": "0fa0bff9ffb062f66fb03372cc5e0ab75726d86c596ef3167278c55e899c3657"
+}

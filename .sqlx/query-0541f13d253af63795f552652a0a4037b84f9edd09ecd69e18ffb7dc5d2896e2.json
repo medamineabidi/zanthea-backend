@@ -1,0 +1,86 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            SELECT id, symbol, name, asset_type, currency, exchange, provider_id, provider, market_cap_rank, logo_url, catalog_name, updated_at\n            FROM assets\n            WHERE symbol = ?\n              ORDER BY\n                  CASE\n                      WHEN asset_type IN ('Stock', 'ETF') THEN 200\n                      WHEN asset_type = 'Commodity' THEN 150\n                      ELSE 100\n                  END DESC,\n                  CASE\n                      WHEN asset_type = 'Crypto' THEN\n                          CASE provider\n                              WHEN 'CoinGecko' THEN 100\n                              WHEN 'Finnhub' THEN 80\n                              WHEN 'TwelveData' THEN 60\n                              ELSE 0\n                          END\n                      WHEN asset_type = 'Commodity' THEN\n                          CASE provider\n                              WHEN 'TwelveData' THEN 100\n                              ELSE 0\n                          END\n                      WHEN asset_type IN ('Stock', 'ETF') THEN\n                          CASE provider\n                              WHEN 'Finnhub' THEN 100\n                              WHEN 'TwelveData' THEN 80\n                              ELSE 0\n                          END\n                      ELSE 0\n                  END DESC,\n                  id ASC\n             LIMIT 1\n            ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "symbol",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "name",
+        "ordinal": 2,
+        "type_info": "Text"
+      },
+      {
+        "name": "asset_type",
+        "ordinal": 3,
+        "type_info": "Text"
+      },
+      {
+        "name": "currency",
+        "ordinal": 4,
+        "type_info": "Text"
+      },
+      {
+        "name": "exchange",
+        "ordinal": 5,
+        "type_info": "Text"
+      },
+      {
+        "name": "provider_id",
+        "ordinal": 6,
+        "type_info": "Text"
+      },
+      {
+        "name": "provider",
+        "ordinal": 7,
+        "type_info": "Text"
+      },
+      {
+        "name": "market_cap_rank",
+        "ordinal": 8,
+        "type_info": "Float"
+      },
+      {
+        "name": "logo_url",
+        "ordinal": 9,
+        "type_info": "Text"
+      },
+      {
+        "name": "catalog_name",
+        "ordinal": 10,
+        "type_info": "Text"
+      },
+      {
+        "name": "updated_at",
+        "ordinal": 11,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "hash": "0541f13d253af63795f552652a0a4037b84f9edd09ecd69e18ffb7dc5d2896e2"
+}

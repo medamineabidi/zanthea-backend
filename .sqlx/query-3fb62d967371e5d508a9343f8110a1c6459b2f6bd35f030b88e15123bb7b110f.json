@@ -1,0 +1,62 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            SELECT date, open, high, low, close, volume, winning_provider, winning_provider_id\n            FROM market_history_cache\n            WHERE provider = ?\n              AND provider_id = ?\n              AND symbol = ?\n              AND asset_type = ?\n              AND range = ?\n              AND date >= ?\n              AND date < datetime(?, '+1 day')\n            ORDER BY date ASC\n            ",
+  "describe": {
+    "columns": [
+      {
+        "name": "date",
+        "ordinal": 0,
+        "type_info": "Text"
+      },
+      {
+        "name": "open",
+        "ordinal": 1,
+        "type_info": "Float"
+      },
+      {
+        "name": "high",
+        "ordinal": 2,
+        "type_info": "Float"
+      },
+      {
+        "name": "low",
+        "ordinal": 3,
+        "type_info": "Float"
+      },
+      {
+        "name": "close",
+        "ordinal": 4,
+        "type_info": "Float"
+      },
+      {
+        "name": "volume",
+        "ordinal": 5,
+        "type_info": "Float"
+      },
+      {
+        "name": "winning_provider",
+        "ordinal": 6,
+        "type_info": "Text"
+      },
+      {
+        "name": "winning_provider_id",
+        "ordinal": 7,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 7
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "hash": "3fb62d967371e5d508a9343f8110a1c6459b2f6bd35f030b88e15123bb7b110f"
+}

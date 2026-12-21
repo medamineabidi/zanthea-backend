@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO portfolios (id, name, base_currency, created_at, updated_at) VALUES (?1, ?2, 'USD', datetime('now'), datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "83843796111e3467f4826959ae79c3d2f74c7bf6fc27b46c80d364664406da27"
+}

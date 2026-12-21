@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT INTO watchlist_items (watchlist_id, asset_id, added_at) VALUES (1, ?1, datetime('now'))",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": []
+  },
+  "hash": "80e8ec11d295d9f092bb68793fb994c08322e667f6d4307ce7f66ae9ba177c8e"
+}

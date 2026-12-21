@@ -1,0 +1,86 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            WITH cte AS (\n                SELECT id, symbol, name, asset_type, currency, exchange, provider_id, provider,\n                       market_cap_rank, logo_url, catalog_name, updated_at,\n                       (CASE WHEN asset_type = 'Crypto'\n                             THEN UPPER(symbol) || '|' || asset_type || '|' || provider_id\n                             ELSE UPPER(symbol) || '|' || asset_type\n                        END) AS identity_key\n                FROM assets\n            )\n            SELECT id, symbol, name, asset_type, currency, exchange, provider_id, provider,\n                   market_cap_rank, logo_url, catalog_name, updated_at\n            FROM cte\n            WHERE identity_key IN (\n                SELECT identity_key\n                FROM cte\n                GROUP BY identity_key\n                HAVING COUNT(*) > 1\n            )\n            ORDER BY symbol, provider, provider_id\n            ",
+  "describe": {
+    "columns": [
+      {
+        "name": "id",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "symbol",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "name",
+        "ordinal": 2,
+        "type_info": "Text"
+      },
+      {
+        "name": "asset_type",
+        "ordinal": 3,
+        "type_info": "Text"
+      },
+      {
+        "name": "currency",
+        "ordinal": 4,
+        "type_info": "Text"
+      },
+      {
+        "name": "exchange",
+        "ordinal": 5,
+        "type_info": "Text"
+      },
+      {
+        "name": "provider_id",
+        "ordinal": 6,
+        "type_info": "Text"
+      },
+      {
+        "name": "provider",
+        "ordinal": 7,
+        "type_info": "Text"
+      },
+      {
+        "name": "market_cap_rank",
+        "ordinal": 8,
+        "type_info": "Float"
+      },
+      {
+        "name": "logo_url",
+        "ordinal": 9,
+        "type_info": "Text"
+      },
+      {
+        "name": "catalog_name",
+        "ordinal": 10,
+        "type_info": "Text"
+      },
+      {
+        "name": "updated_at",
+        "ordinal": 11,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "hash": "0d63560381f036ee8a5ee035223ca9fbfd7a54f5bc2974870b50f269b36cd7a7"
+}
